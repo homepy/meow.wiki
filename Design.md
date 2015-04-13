@@ -1,4 +1,4 @@
-1. Web
+# Web
 
 MVC Framwork： Spring Web MVC 3
 
@@ -10,13 +10,11 @@ Validation: JQuery Validation Plugin
 
 
 
-3. Database
+# Database
 
 数据库设计基本原则: 见DataBase的相关章节
 
-ORM Framework： 
-
-追求高性能的应用，如各种Web服务，当然就是MyBatis了。如果项目再简单点，Spring JDBC其实也不错。
+Framework： MyBatis, Spring JDBC
 
 传统数据库: MariaDB
 
@@ -25,7 +23,7 @@ ORM Framework：
 NOSQL数据库: Cassandra
 
 
-3. Services
+# Services
 
 Security Framework： Apache Shiro
 
@@ -34,7 +32,7 @@ JMS： ActiveMQ
 Schedule： Quartz
 
 
-4. Utilizes
+# Utilizes
 
 General： Apache Commons
 
@@ -44,12 +42,12 @@ JSON： fast json
 
 Logging: Slf4j作为入口，Log4j 1.x作为实现
 
-5. Test
+# Test
 
 Unit Test： JUnit, AssertJ作为Assert语句库
 
 
-6. Development Environment
+# Development Environment
 
 JDK 8
 Tomcat 7
